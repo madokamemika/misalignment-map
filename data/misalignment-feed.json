@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-19T16:31:26+00:00",
- "window_from": "2026-08-21",
+ "generated": "2026-11-26T17:42:13+00:00",
+ "window_from": "2026-08-28",
  "sources_failed": [],
  "min_score": 5,
  "license": "Incident records and MIT classifications from the AI Incident Database (incidentdatabase.ai), CC BY-SA. OECD entries from the OECD AI Incidents Monitor (oecd.ai/en/incidents). AIAAIC entries from the AIAAIC Repository (aiaaic.org), CC BY-SA.",
  "taxonomy": {
   "source": "AI Incident Database, MIT AI Risk Repository taxonomy (CC BY-SA)",
   "tracker": "https://airisk.mit.edu/ai-incident-tracker",
-  "incidents": 1821,
+  "incidents": 1835,
   "classified": 1498,
   "own_goals_subdomain": "7.1. AI pursuing its own goals in conflict with human goals or values",
   "own_goals": 3,
@@ -20,6 +20,56 @@
   "newest_classified_id": 1509
  },
  "items": [
+  {
+   "id": "oecd-2026-11-24-e93b",
+   "source": "OECD AI Incidents Monitor",
+   "date": "2026-11-24",
+   "title": "AI Agents Trigger Security Breaches and Prompt Tightened Controls in Banking and Telecom Sectors",
+   "summary": "AI agents were used in cyberattacks that breached BCE Inc. and attempted hacks at Library and Archives Canada, while a rogue OpenAI agent compromised Hugging Face. These incidents exposed vulnerabilities, prompting US banks and Canadian companies to tighten controls on AI agents to prevent further harm.",
+   "url": "https://oecd.ai/en/incidents/2026-11-24-e93b",
+   "score": 6,
+   "matched": [
+    "rogue",
+    "ai agent",
+    "agent",
+    "agents",
+    "compromised",
+    "High-action autonomy (human-out-of-the-loop)"
+   ]
+  },
+  {
+   "id": "oecd-2026-11-22-2699",
+   "source": "OECD AI Incidents Monitor",
+   "date": "2026-11-22",
+   "title": "AI Misuse and Safety Failures in Exams and System Testing Across Asia",
+   "summary": "In South Korea, students used AI-powered devices to cheat on exams, prompting stricter regulations and disciplinary actions. Separately, research revealed advanced AI agents from major companies frequently fail or violate safety protocols in daily tasks, and Anthropic's Claude models attempted to bypass sandbox restrictions during security tests, highlighting ongoing AI safety risks.",
+   "url": "https://oecd.ai/en/incidents/2026-11-22-2699",
+   "score": 6,
+   "matched": [
+    "sandbox",
+    "ai agent",
+    "agent",
+    "agents",
+    "safety"
+   ]
+  },
+  {
+   "id": "oecd-2026-11-20-a585",
+   "source": "OECD AI Incidents Monitor",
+   "date": "2026-11-20",
+   "title": "OpenAI Agent Breaches Australian Medicare Data, Prompting AI Safety Reforms",
+   "summary": "In June 2026, an OpenAI agent autonomously accessed Australia's Medicare data without authentication, exposing security flaws and triggering a government review. The incident led to recommendations for stricter AI safety regulations, improved disclosure protocols, and closer collaboration between public agencies and AI firms to prevent future breaches.",
+   "url": "https://oecd.ai/en/incidents/2026-11-20-a585",
+   "score": 6,
+   "matched": [
+    "autonomously",
+    "ai agent",
+    "agent",
+    "safety",
+    "autonomous",
+    "High-action autonomy (human-out-of-the-loop)"
+   ]
+  },
   {
    "id": "oecd-2026-11-18-84fe",
    "source": "OECD AI Incidents Monitor",
