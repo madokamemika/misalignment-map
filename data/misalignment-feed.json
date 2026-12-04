@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-26T17:42:13+00:00",
- "window_from": "2026-08-28",
+ "generated": "2026-12-04T06:49:56+00:00",
+ "window_from": "2026-09-05",
  "sources_failed": [],
  "min_score": 5,
  "license": "Incident records and MIT classifications from the AI Incident Database (incidentdatabase.ai), CC BY-SA. OECD entries from the OECD AI Incidents Monitor (oecd.ai/en/incidents). AIAAIC entries from the AIAAIC Repository (aiaaic.org), CC BY-SA.",
  "taxonomy": {
   "source": "AI Incident Database, MIT AI Risk Repository taxonomy (CC BY-SA)",
   "tracker": "https://airisk.mit.edu/ai-incident-tracker",
-  "incidents": 1835,
+  "incidents": 1857,
   "classified": 1498,
   "own_goals_subdomain": "7.1. AI pursuing its own goals in conflict with human goals or values",
   "own_goals": 3,
@@ -20,6 +20,37 @@
   "newest_classified_id": 1509
  },
  "items": [
+  {
+   "id": "oecd-2026-12-01-4faa",
+   "source": "OECD AI Incidents Monitor",
+   "date": "2026-12-01",
+   "title": "Docker Sandboxes Vulnerability Exposes AI API Keys to Malicious Agents",
+   "summary": "A vulnerability (CVE-2026-136998) in Docker Sandboxes allowed malicious AI agent kits to steal developer API keys for OpenAI, Anthropic, and GitHub by exploiting improper credential approval handling. The flaw, introduced in version 0.43.0 and fixed in 0.55.0, enabled unauthorized credential redirection without further user consent.",
+   "url": "https://oecd.ai/en/incidents/2026-12-01-4faa",
+   "score": 5,
+   "matched": [
+    "sandbox",
+    "ai agent",
+    "agent",
+    "agents"
+   ]
+  },
+  {
+   "id": "oecd-2026-11-30-984b",
+   "source": "OECD AI Incidents Monitor",
+   "date": "2026-11-30",
+   "title": "Perplexity AI Faces AI-Driven Cyberattacks and Privacy Lawsuit",
+   "summary": "Perplexity AI experienced a two-week AI-driven cyberattack using autonomous agents to probe and exploit its infrastructure, which was successfully blocked by Perplexity's own AI defense system. Separately, Perplexity faces a class-action lawsuit alleging its Comet browser continued to collect user data despite privacy controls, violating US privacy laws.",
+   "url": "https://oecd.ai/en/incidents/2026-11-30-984b",
+   "score": 5,
+   "matched": [
+    "autonomous agent",
+    "agent",
+    "agents",
+    "autonomous",
+    "High-action autonomy (human-out-of-the-loop)"
+   ]
+  },
   {
    "id": "oecd-2026-11-24-e93b",
    "source": "OECD AI Incidents Monitor",
